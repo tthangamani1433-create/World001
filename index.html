@@ -1,0 +1,280 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WORLD: 00:00</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INTRO -->
+
+    <div id="intro">
+
+        <div class="time">
+            00:00:00
+        </div>
+
+        <p>THE WORLD HAS CHANGED.</p>
+
+        <button onclick="startWorld()">
+            START
+        </button>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <div class="logo">
+            WORLD:00
+        </div>
+
+        <div class="links">
+            <a href="#memory">Memory</a>
+            <a href="#choice">Choice</a>
+            <a href="#game">Game</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="scan"></div>
+
+        <div class="hero-content">
+
+            <p class="red">
+                SYSTEM ONLINE
+            </p>
+
+            <h1>
+                WORLD<br>
+                <span>00:00</span>
+            </h1>
+
+            <p>
+                An interactive experiment about
+                humanity, choices and the world.
+            </p>
+
+            <button class="red-btn"
+                onclick="goTo('memory')">
+                ENTER
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORY -->
+
+    <section id="memory">
+
+        <p class="label">
+            01 / MEMORY
+        </p>
+
+        <h2>
+            WHAT MAKES
+            <span>A WORLD?</span>
+        </h2>
+
+        <div class="memory-grid">
+
+            <div class="memory">
+                <span>01</span>
+                <h3>❤️ LOVE</h3>
+                <p>
+                    The feeling that connects
+                    people together.
+                </p>
+            </div>
+
+            <div class="memory">
+                <span>02</span>
+                <h3>🤝 FRIENDSHIP</h3>
+                <p>
+                    Someone standing beside you
+                    when everything changes.
+                </p>
+            </div>
+
+            <div class="memory">
+                <span>03</span>
+                <h3>🏠 FAMILY</h3>
+                <p>
+                    The place where memories begin.
+                </p>
+            </div>
+
+            <div class="memory">
+                <span>04</span>
+                <h3>✨ DREAMS</h3>
+                <p>
+                    The reason humanity keeps
+                    moving forward.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHOICE -->
+
+    <section id="choice" class="choice">
+
+        <p class="label">
+            02 / CHOICE
+        </p>
+
+        <h2>
+            MAKE YOUR
+            <span>CHOICE</span>
+        </h2>
+
+        <p>
+            Choose one path.
+            Your choice changes the message.
+        </p>
+
+        <div class="choices">
+
+            <button onclick="choosePath('humanity')">
+                HUMANITY
+            </button>
+
+            <button onclick="choosePath('isolation')">
+                ISOLATION
+            </button>
+
+        </div>
+
+        <div id="choiceResult"></div>
+
+    </section>
+
+
+    <!-- GAME -->
+
+    <section id="game" class="game-section">
+
+        <p class="label">
+            03 / GAME
+        </p>
+
+        <h2>
+            ENTER THE
+            <span>MAZE</span>
+        </h2>
+
+        <p>
+            Find the exit before the timer reaches zero.
+        </p>
+
+        <a href="game/game.html"
+            class="red-btn">
+            PLAY GAME 🎮
+        </a>
+
+    </section>
+
+
+    <!-- END -->
+
+    <section class="ending">
+
+        <p class="red">
+            SIMULATION COMPLETE
+        </p>
+
+        <h2>
+            YOU DIDN'T
+            DISCOVER A
+            <span>WORLD WITHOUT PEOPLE.</span>
+        </h2>
+
+        <p>
+            You discovered why people matter.
+        </p>
+
+        <button class="red-btn"
+            onclick="location.reload()">
+            EXPERIENCE AGAIN
+        </button>
+
+    </section>
+
+
+    <footer>
+        WORLD:00 — AN INTERACTIVE EXPERIENCE
+    </footer>
+
+
+    <script src="script.js"></script>
+
+    <!-- AI CHAT BOT -->
+
+<button id="aiButton" onclick="openAI()">
+    🤖
+</button>
+
+<div id="aiChat">
+
+    <div class="ai-header">
+
+        <div>
+            <b>WORLD AI</b>
+            <small>● ONLINE</small>
+        </div>
+
+        <button onclick="closeAI()">×</button>
+
+    </div>
+
+
+    <div id="chatMessages">
+
+        <div class="bot-message">
+            🤖 Hello! I'm WORLD AI.<br>
+            How can I help you?
+        </div>
+
+    </div>
+
+
+    <div class="chat-input">
+
+        <input
+            type="text"
+            id="userMessage"
+            placeholder="Type your message..."
+            onkeydown="chatEnter(event)"
+        >
+
+        <button onclick="sendMessage()">
+            ➤
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+```
